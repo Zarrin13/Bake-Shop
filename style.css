@@ -1,0 +1,174 @@
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Roboto', sans-serif;
+  background: linear-gradient(to right, #ffe0ec, #fff7f0);
+  color: #5c3d2e;
+  line-height: 1.6;
+}
+
+header {
+  background-color: #ffb6c1;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  transition: background-color 0.3s ease;
+}
+
+header h1 {
+  font-family: "Lobster", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 3rem;
+text-align: center;
+}
+
+nav a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: #5c3d2e;
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+
+nav a:hover {
+  color: #ff4081;
+}
+
+.hero {
+  text-align: center;
+  padding: 60px 20px;
+  background: url('https://via.placeholder.com/1200x400?text=Cake+Background') center/cover no-repeat;
+  color: white;
+  text-shadow: 1px 1px 3px rgba(0,0,0,0.4);
+}
+
+.hero h2 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+  color: #5c3d2e;
+  font-family: "Satisfy", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+  color: #ff4081;
+}
+
+button {
+  background-color: #ff4081;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  font-size: 1rem;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: background-color 0.4s ease;
+}
+
+button:hover {
+  background-color: #e91e63;
+}
+
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin: 40px 20px;
+  gap: 20px;
+}
+
+.card {
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  overflow: hidden;
+  width: 300px;
+  transition: transform 0.3s ease;
+}
+p{font-family: "Zeyada", cursive;
+  font-weight: 400;
+  font-style: normal;}
+
+.card:hover {
+  transform: translateY(-10px);
+}
+
+.card img {
+  width: 100%;
+  height: auto;
+}
+
+.card h3 {
+  padding: 15px;
+  text-align: center;
+  font-size: 1.2rem;
+  color: #5c3d2e;
+}
+
+footer {
+  background-color: #fce4ec;
+  padding: 20px;
+  text-align: center;
+  font-size: 0.9rem;
+}
+
+.socials i {
+  margin: 0 10px;
+  font-size: 1.5rem;
+  color: #5c3d2e;
+  transition: color 0.3s ease;
+}
+
+.socials i:hover {
+  color: #ff4081;
+}
+
+/* Responsive Styles */
+@media (max-width: 768px) {
+  .cards {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  header h1 {
+    font-size: 2rem;
+  }
+
+  .hero h2 {
+    font-size: 2rem;
+  }
+
+  button {
+    width: 80%;
+  }
+}
+
+
+
+
+
+
+
+.card p {
+  padding: 0 15px;
+  font-size: 0.95rem;
+  color: #7a5c4b;
+}
+
+.price {
+  display: block;
+  padding: 10px 15px 20px;
+  font-weight: bold;
+  color: #e91e63;
+  font-size: 1rem;
+  text-align: center;
+}
